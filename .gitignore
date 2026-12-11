@@ -1,0 +1,11 @@
+api/**/target/
+*.class
+ui/node_modules/
+ui/.svelte-kit/
+ui/build/
+uploads/
+.env
+.env.*
+*.env
+.idea/
+.vscode/

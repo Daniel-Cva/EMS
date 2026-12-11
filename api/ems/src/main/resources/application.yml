@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: ems
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/ems_db}
+    username: ${DB_USER:root}
+    password: ${DB_PASS}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+
+ems:
+  auth:
+    jwt-secret: ${JWT_SECRET:}
+    admin-username: ${ADMIN_USERNAME:}
+    admin-password: ${ADMIN_PASSWORD:}
+  cors:
+    allowed-origin: ${UI_ORIGIN:http://localhost:5173}
+  documents:
+    upload-directory: ${UPLOAD_DIR:./uploads}
+
+springdoc:
+  api-docs:
+    enabled: ${SWAGGER_ENABLED:true}
+  swagger-ui:
+    enabled: ${SWAGGER_ENABLED:true}

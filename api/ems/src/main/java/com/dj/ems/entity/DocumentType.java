@@ -1,0 +1,5 @@
+package com.dj.ems.entity;
+
+public enum DocumentType {
+    AADHAAR, PAN, PASSPORT, RESUME, OFFER_LETTER, EDUCATION_CERTIFICATE, EXPERIENCE_LETTER, BANK_PROOF, OTHER
+}
